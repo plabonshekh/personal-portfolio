@@ -1,6 +1,9 @@
 "use client";
 
 const keywords = [
+  "Self-serve SaaS",
+  "Shopify Apps",
+  "Enterprise ERP",
   "GovTech",
   "AI / ML",
   "B2B SaaS",
@@ -32,7 +35,7 @@ export function LogoStrip() {
             className="inline-flex items-center gap-6 text-xs font-bold uppercase tracking-[0.25em] text-neutral-800 dark:text-neutral-300 px-6"
           >
             {kw}
-            <span className="text-neutral-400 dark:text-neutral-600">—</span>
+            <span className="text-neutral-400 dark:text-neutral-600">·</span>
           </span>
         ))}
       </div>

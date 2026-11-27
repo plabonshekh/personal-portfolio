@@ -16,7 +16,7 @@ export function Hero() {
             style={{ animation: "fadeInUp 0.4s ease-out 0.1s both" }}
             className="mb-8 text-xs font-semibold uppercase tracking-[0.3em] text-neutral-400 dark:text-neutral-500"
           >
-            Engineer → Product Manager · GovTech · AI · SaaS
+            Head of Product &amp; Growth · Inument Solutions
           </p>
 
           {/* Main headline */}
@@ -42,10 +42,10 @@ export function Hero() {
             style={{ animation: "fadeInUp 0.5s ease-out 0.4s both" }}
             className="max-w-xl text-lg leading-relaxed text-neutral-500 dark:text-neutral-400 mb-10"
           >
-            I started as a software engineer. Eight years later, I lead products that
-            millions depend on — across AI SaaS, GovTech, and B2B platforms.
-            Engineering instinct plus product thinking: I read the diff, prototype
-            the idea, and still close the sprint.
+            I started as a founding engineer. Now I own products end to end, from
+            vision and roadmap to rollout and results: enterprise ERP, national
+            GovTech that millions depend on, AI SaaS, and self-serve Shopify apps.
+            Business and technical PM in one person.
           </p>
 
           {/* CTAs */}
@@ -78,7 +78,7 @@ export function Hero() {
           <div className="relative w-72 xl:w-80 aspect-[3/4] overflow-hidden border border-neutral-200 dark:border-neutral-800">
             <Image
               src="/images/plabon.jpeg"
-              alt="Plabon Shekh — Senior Product Manager"
+              alt="Plabon Shekh, Head of Product &amp; Growth"
               fill
               className="object-cover object-center grayscale"
               priority

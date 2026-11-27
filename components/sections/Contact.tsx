@@ -60,7 +60,7 @@ export function Contact() {
         {/* Domains */}
         <AnimatedSection delay={0.12} className="mb-20">
           <p className="text-xs font-mono text-neutral-600 tracking-widest">
-            GovTech · AI/ML · Enterprise SaaS · Remote or Global
+            Enterprise &amp; Workflow · AI Products · Self-serve SaaS · Remote or Global
           </p>
         </AnimatedSection>
 

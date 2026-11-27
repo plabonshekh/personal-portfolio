@@ -8,7 +8,7 @@ const stats = [
   { value: "94%",   keyword: "Accuracy",  description: "AI matching precision on Voxcruit" },
   { value: "500",   keyword: "Clients",   description: "acquired from zero in 6 months" },
   { value: "$200K", keyword: "Saved",     description: "annual operating cost reduction" },
-  { value: "60%",   keyword: "Growth",    description: "platform engagement increase" },
+  { value: "+42%",  keyword: "Installs",  description: "Gratify installs in my second month" },
   { value: "1M+",   keyword: "Downloads", description: "mobile app installs in 30 days" },
   { value: "35%",   keyword: "Retention", description: "increase driven through experimentation" },
 ];

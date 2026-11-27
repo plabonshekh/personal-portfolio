@@ -46,6 +46,25 @@ export function Experience() {
                       {item.description[0]}
                     </p>
 
+                    {item.description.length > 1 && (
+                      <details className="group mt-5 max-w-2xl">
+                        <summary className="cursor-pointer list-none text-xs font-semibold uppercase tracking-widest text-neutral-400 dark:text-neutral-500 hover:text-neutral-900 dark:hover:text-white transition-colors">
+                          <span className="group-open:hidden">+ Show details</span>
+                          <span className="hidden group-open:inline">− Hide details</span>
+                        </summary>
+                        <ul className="mt-4 space-y-2.5">
+                          {item.description.slice(1).map((line) => (
+                            <li
+                              key={line}
+                              className="relative pl-5 text-sm leading-relaxed text-neutral-500 dark:text-neutral-400 before:absolute before:left-0 before:top-[0.6em] before:h-px before:w-2.5 before:bg-neutral-300 dark:before:bg-neutral-700"
+                            >
+                              {line}
+                            </li>
+                          ))}
+                        </ul>
+                      </details>
+                    )}
+
                     {item.metrics && item.metrics.length > 0 && (
                       <div className="mt-8 flex flex-wrap gap-10">
                         {item.metrics.map((metric) => (

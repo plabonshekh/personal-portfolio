@@ -6,40 +6,40 @@ const items = [
   {
     num: "01",
     title: "Co-Founding & Entrepreneurship",
-    body: "Started as the founding engineer at Rokkhi — built the backend and mobile frontend from scratch, then scaled into product and team leadership. Grew platform engagement 60%, held NPS 60+, and cut operating costs by $200K through data-driven process improvements.",
+    body: "Started as the founding engineer at Rokkhi: built the backend, APIs, mobile app and coding standards, then moved into product and led the engineering, marketing and sales squad. Raised $0.3M from UK, Australian and local investors, grew engagement 60%, held NPS 60+, and cut operating costs by $200K a year.",
   },
   {
     num: "02",
     title: "Cross-functional Leadership",
-    body: "Ran 3 simultaneous product tracks across 6 cross-functional teams of 25 people at ArchiConnect — all delivered on time and under budget. At Penta Global, directed ERP rollout for the Anti-Corruption Commission of Bangladesh across 47 distributed offices, from requirements through go-live.",
+    body: "Led 25 people in 6 cross-functional teams on 3 product tracks at ArchiConnect, all on time and under budget. At Penta Global, ran the ERP rollout for the Anti-Corruption Commission of Bangladesh across 47 offices, from gap analysis and SRS through training, go-live and post-launch support.",
   },
   {
     num: "03",
     title: "National-Scale Governance",
-    body: "Took ownership of Bangladesh's national digital infrastructure — the Election Management System (1M+ downloads in 30 days, zero downtime under peak load) and BDRIS National Digital ID. Operating at government scale demands a different kind of product discipline.",
+    body: "Took ownership of Bangladesh's national digital infrastructure: the Election Management System (1M+ downloads in 30 days, zero downtime under peak load) and BDRIS, the national digital ID (20% faster release cycle). Government scale demands a different kind of product discipline.",
   },
   {
     num: "04",
     title: "Social Impact & Field Research",
-    body: "Solo-built the Gorjon app end-to-end — designed the database, architected the backend, and shipped the mobile frontend. Conducted user research across 10 slum communities and translated findings directly into product decisions. No intermediary, no handoff.",
+    body: "Built the Gorjon app solo for Plan International: database, backend and mobile, from design to release. Ran field research in 10 underserved communities and turned the findings straight into shipped features. No intermediary, no handoff.",
   },
   {
     num: "05",
-    title: "PM Mentorship",
-    body: "Mentored 5 junior product managers — working through roadmap thinking, stakeholder communication, prioritisation frameworks, and the hard stuff no course teaches. Good PMs make other PMs better. That's the multiplier.",
+    title: "Leading PM Teams",
+    body: "Led the product management department at Penta Global and lead it now at Inument Solutions. Mentored 5 junior PMs on roadmap thinking, PRD and SRS reviews, stakeholder communication and prioritisation. Good PMs make other PMs better. That's the multiplier.",
   },
   {
     num: "06",
     title: "Business Consultancy",
-    body: "Advised two online businesses on strategy, marketing, and startup culture — a food and bakery brand and a fashion label specialising in inclusive sizing. Helped them build business plans, define growth levers, and think like operators, not just sellers.",
+    body: "Advised two online businesses on strategy, marketing and startup culture: a food and bakery brand and a fashion label specialising in inclusive sizing. Helped them build business plans, define growth levers, and think like operators, not just sellers.",
   },
 ];
 
 const stats = [
-  { value: "25",  label: "People led\nacross teams" },
+  { value: "30",  label: "People in the\nlargest team led" },
   { value: "5",   label: "Junior PMs\nmentored" },
-  { value: "100+", label: "Stakeholder\ninterviews run" },
-  { value: "10+", label: "Communities\nfield-researched" },
+  { value: "50+", label: "User & stakeholder\ninterviews run" },
+  { value: "10", label: "Communities\nfield-researched" },
   { value: "3",   label: "Startups\nfounded or advised" },
   { value: "8+",  label: "Years across\nengineering & product" },
 ];
@@ -72,8 +72,8 @@ export function BeyondPM() {
 
         <AnimatedSection className="mb-16" delay={0.1}>
           <p className="text-neutral-500 dark:text-neutral-400 leading-relaxed max-w-2xl text-lg">
-            From co-founding a startup and raising venture capital, to governing
-            national digital infrastructure and doing field research in urban slums —
+            From co-founding a startup and raising investment, to running national
+            digital infrastructure and doing field research in underserved communities,
             my work has never fit neatly inside a job description.
           </p>
         </AnimatedSection>
