@@ -20,10 +20,10 @@ const playfair = Playfair_Display({
 });
 
 export const metadata: Metadata = {
-  title: `${personalInfo.name} — ${personalInfo.title}`,
+  title: `${personalInfo.name} | ${personalInfo.title}`,
   description: personalInfo.tagline,
   openGraph: {
-    title: `${personalInfo.name} — ${personalInfo.title}`,
+    title: `${personalInfo.name} | ${personalInfo.title}`,
     description: personalInfo.tagline,
     type: "website",
   },
