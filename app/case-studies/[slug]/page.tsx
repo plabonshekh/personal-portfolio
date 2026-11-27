@@ -17,7 +17,7 @@ export async function generateMetadata({ params }: PageProps): Promise<Metadata>
   const cs = getCaseStudy(params.slug);
   if (!cs) return { title: "Not Found" };
   return {
-    title: `${cs.title} — Plabon Shekh`,
+    title: `${cs.title} | Plabon Shekh`,
     description: cs.tagline,
   };
 }
