@@ -2,11 +2,11 @@ import { PersonalInfo } from "@/types";
 
 export const personalInfo: PersonalInfo = {
   name: "Plabon Shekh",
-  title: "Senior Product Manager",
-  tagline: "Software engineer turned Senior Product Manager — 8+ years building products from 0→1 across AI SaaS, GovTech, and B2B platforms. I read code, prototype with LLMs, and ship measurable improvements every sprint.",
-  bio: "I started as a software engineer. Now I lead products that millions of people depend on. Eight years bridging engineering instinct with product strategy — across AI SaaS, GovTech, and B2B platforms. I can read a diff, prototype with LLMs, and still close the sprint on time.",
+  title: "Product Leader",
+  tagline: "Head of Product & Growth at Inument Solutions. Founding engineer turned product leader: 8+ years building enterprise, workflow and AI products, national-scale GovTech and self-serve SaaS, from vision and roadmap to rollout and post-launch results.",
+  bio: "I started as a founding engineer. Now I lead products end to end, from vision and roadmap to rollout and post-launch results, across enterprise ERP, national-scale GovTech, AI SaaS and self-serve Shopify apps. Architecture, APIs, integrations and data flows are familiar ground, and AI tools are part of my daily product work.",
   email: "plabon.shekh7@gmail.com",
   linkedin: "https://www.linkedin.com/in/plabonshekh/",
   resumeUrl: "/resume.pdf",
-  avatarUrl: "/images/avatar.jpg",
+  avatarUrl: "/images/plabon.jpeg",
 };
