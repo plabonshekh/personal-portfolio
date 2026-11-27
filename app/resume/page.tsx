@@ -3,7 +3,7 @@ export default function ResumePage() {
     <div className="fixed inset-0 w-screen h-screen bg-neutral-950 flex flex-col">
       <div className="flex items-center justify-between px-6 py-3 bg-neutral-900 border-b border-neutral-800 shrink-0">
         <span className="text-xs font-mono text-neutral-400 uppercase tracking-widest">
-          Plabon Shekh — Resume
+          Plabon Shekh · Resume
         </span>
         <a
           href="/resume.pdf"
@@ -16,7 +16,7 @@ export default function ResumePage() {
       <iframe
         src="/resume.pdf"
         className="flex-1 w-full border-none"
-        title="Plabon Shekh — Product Manager Resume"
+        title="Plabon Shekh, Product Manager Resume"
       />
     </div>
   );
