@@ -4,6 +4,11 @@ const nextConfig = {
   images: {
     formats: ["image/avif", "image/webp"],
   },
+  // /resume-view.pdf serves the same file inline (no attachment header) so the
+  // /resume page can embed it. /resume.pdf keeps the download header below.
+  async rewrites() {
+    return [{ source: "/resume-view.pdf", destination: "/resume.pdf" }];
+  },
   async headers() {
     return [
       {

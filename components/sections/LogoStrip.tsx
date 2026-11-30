@@ -21,22 +21,28 @@ const keywords = [
 ];
 
 export function LogoStrip() {
-  const items = [...keywords, ...keywords];
+  // The list is rendered twice for a seamless loop; the copy is hidden from
+  // screen readers so the keywords are announced once.
+  const groups = [false, true];
 
   return (
-    <div className="border-y border-neutral-100 dark:border-neutral-900 py-5 overflow-hidden">
+    <div className="group border-y border-neutral-100 dark:border-neutral-900 py-5 overflow-hidden">
       <div
-        className="flex whitespace-nowrap"
+        className="flex w-max whitespace-nowrap group-hover:[animation-play-state:paused]"
         style={{ animation: "ticker 22s linear infinite" }}
       >
-        {items.map((kw, i) => (
-          <span
-            key={i}
-            className="inline-flex items-center gap-6 text-xs font-bold uppercase tracking-[0.25em] text-neutral-800 dark:text-neutral-300 px-6"
-          >
-            {kw}
-            <span className="text-neutral-400 dark:text-neutral-600">·</span>
-          </span>
+        {groups.map((isCopy) => (
+          <ul key={String(isCopy)} aria-hidden={isCopy || undefined} className="flex" aria-label={isCopy ? undefined : "Areas of work"}>
+            {keywords.map((kw) => (
+              <li
+                key={kw}
+                className="inline-flex items-center gap-6 text-xs font-bold uppercase tracking-[0.25em] text-neutral-800 dark:text-neutral-300 px-6"
+              >
+                {kw}
+                <span aria-hidden="true" className="text-neutral-400 dark:text-neutral-600">·</span>
+              </li>
+            ))}
+          </ul>
         ))}
       </div>
     </div>

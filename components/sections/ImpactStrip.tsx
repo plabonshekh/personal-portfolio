@@ -3,26 +3,22 @@
 import { AnimatedSection } from "@/components/ui/AnimatedSection";
 
 const stats = [
-  { value: "8+",    keyword: "Years",     description: "of product leadership experience" },
-  { value: "170M+", keyword: "Citizens",  description: "reached across national platforms" },
-  { value: "94%",   keyword: "Accuracy",  description: "AI matching precision on Voxcruit" },
-  { value: "500",   keyword: "Clients",   description: "acquired from zero in 6 months" },
-  { value: "$200K", keyword: "Saved",     description: "annual operating cost reduction" },
-  { value: "+42%",  keyword: "Installs",  description: "Gratify installs in my second month" },
-  { value: "1M+",   keyword: "Downloads", description: "mobile app installs in 30 days" },
-  { value: "35%",   keyword: "Retention", description: "increase driven through experimentation" },
+  { value: "1M+",   keyword: "Downloads", description: "Election Management System app, first 30 days" },
+  { value: "80%",   keyword: "MoM growth", description: "ArchiConnect revenue, 3 months in a row" },
+  { value: "+42%",  keyword: "Installs",  description: "Gratify, my second month at Inument" },
+  { value: "$200K", keyword: "Saved",     description: "Rokkhi annual operating costs" },
 ];
 
 export function ImpactStrip() {
   return (
-    <section className="relative bg-neutral-950 overflow-hidden">
+    <section data-band="dark" className="relative bg-neutral-950 overflow-hidden">
       <div className="section-num-dark">01</div>
-      <div className="relative z-10 mx-auto max-w-6xl px-6 py-24 md:py-36">
+      <div className="relative z-10 mx-auto max-w-6xl px-6 pt-24 pb-8 md:pt-36 md:pb-12">
         <div className="flex items-center gap-4 mb-16">
-          <span className="text-xs font-mono text-neutral-600">(01)</span>
-          <p className="text-xs font-bold uppercase tracking-[0.25em] text-neutral-500">
+          <span className="text-xs font-mono text-neutral-400">(01)</span>
+          <h2 className="text-xs font-bold uppercase tracking-[0.25em] text-neutral-400">
             Impact in Numbers
-          </p>
+          </h2>
           <div className="flex-1 h-px bg-neutral-800" />
         </div>
 
@@ -35,7 +31,7 @@ export function ImpactStrip() {
               <p className="mt-3 text-sm font-semibold text-neutral-300 uppercase tracking-widest">
                 {stat.keyword}
               </p>
-              <p className="mt-1 text-xs text-neutral-600 leading-snug max-w-[180px]">
+              <p className="mt-2 text-sm text-neutral-400 leading-snug max-w-[200px]">
                 {stat.description}
               </p>
             </AnimatedSection>

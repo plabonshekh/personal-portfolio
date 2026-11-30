@@ -2,13 +2,18 @@ export interface Metric {
   label: string;
   value: string;
   context: string;
+  /** How the number was measured. Shown under the metric when present. */
+  method?: string;
 }
 
 export interface CaseStudySection {
   heading: string;
-  body: string;
-  type: "text" | "image" | "callout";
+  /** One string per paragraph. */
+  body: string[];
+  /** A boxed note under the section, e.g. the option that was rejected. */
+  aside?: { label: string; body: string };
   imageUrl?: string;
+  imageAlt?: string;
 }
 
 export interface CaseStudy {
@@ -18,12 +23,9 @@ export interface CaseStudy {
   company: string;
   timeline: string;
   role: string;
-  coverImage: string;
-  accentColor: string;
   tags: string[];
   metrics: Metric[];
   sections: CaseStudySection[];
-  featured: boolean;
 }
 
 export interface ExperienceItem {

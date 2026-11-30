@@ -2,36 +2,65 @@
 
 import { useState, useEffect } from "react";
 import Link from "next/link";
+import { usePathname } from "next/navigation";
 import { Menu, X } from "lucide-react";
 import { ThemeToggle } from "@/components/ThemeToggle";
 import { cn } from "@/lib/utils";
 import { personalInfo } from "@/data/personalInfo";
 
 const navLinks = [
-  { label: "Career", href: "#experience" },
-  { label: "Case Studies", href: "#work" },
-  { label: "Leadership", href: "#beyond" },
-  { label: "About", href: "#about" },
-  { label: "Contact", href: "#contact" },
+  { label: "Case Studies", href: "/#work" },
+  { label: "Career", href: "/#experience" },
+  { label: "Leadership", href: "/#beyond" },
+  { label: "About", href: "/#about" },
+  { label: "Contact", href: "/#contact" },
 ];
 
 export function Navbar() {
   const [scrolled, setScrolled] = useState(false);
+  const [overDark, setOverDark] = useState(false);
   const [menuOpen, setMenuOpen] = useState(false);
+  const pathname = usePathname();
 
   useEffect(() => {
-    const onScroll = () => setScrolled(window.scrollY > 10);
-    window.addEventListener("scroll", onScroll);
-    return () => window.removeEventListener("scroll", onScroll);
-  }, []);
+    // Over an always-dark band (data-band="dark"), the header switches to its
+    // dark styles so it never sits as a light slab on a black section.
+    const probeY = 36; // roughly the vertical middle of the header
+    const onScroll = () => {
+      setScrolled(window.scrollY > 10);
+      const bands = document.querySelectorAll<HTMLElement>('[data-band="dark"]');
+      let dark = false;
+      bands.forEach((el) => {
+        const r = el.getBoundingClientRect();
+        if (r.top <= probeY && r.bottom >= probeY) dark = true;
+      });
+      setOverDark(dark);
+    };
+    onScroll();
+    window.addEventListener("scroll", onScroll, { passive: true });
+    window.addEventListener("resize", onScroll);
+    return () => {
+      window.removeEventListener("scroll", onScroll);
+      window.removeEventListener("resize", onScroll);
+    };
+  }, [pathname]);
+
+  // The resume viewer is a full-screen page with its own header.
+  if (pathname === "/resume") return null;
 
   return (
     <header
       className={cn(
         "fixed top-0 left-0 right-0 z-50 transition-all duration-300",
-        scrolled
-          ? "bg-white/90 dark:bg-neutral-950/90 backdrop-blur-md border-b border-neutral-200 dark:border-neutral-800"
-          : "bg-transparent"
+        // "dark" switches the header's children to their dark styles; the
+        // header's own background is set directly because Tailwind's dark:
+        // variant only matches descendants of .dark, not the element itself.
+        overDark && "dark",
+        !scrolled
+          ? "bg-transparent"
+          : overDark
+            ? "bg-neutral-950/90 backdrop-blur-md border-b border-neutral-800"
+            : "bg-white/90 dark:bg-neutral-950/90 backdrop-blur-md border-b border-neutral-200 dark:border-neutral-800"
       )}
     >
       <nav className="mx-auto flex max-w-6xl items-center justify-between px-6 py-5">
@@ -57,13 +86,12 @@ export function Navbar() {
 
         <div className="hidden md:flex items-center gap-3">
           <ThemeToggle />
-          <a
-            href={personalInfo.resumeUrl}
-            download="Plabon_Shekh_Product_Manager"
+          <Link
+            href="/resume"
             className="text-sm font-semibold border border-neutral-300 dark:border-neutral-700 text-neutral-700 dark:text-neutral-300 hover:bg-neutral-900 hover:text-white dark:hover:bg-white dark:hover:text-neutral-900 px-4 py-1.5 rounded-full transition-all"
           >
             Resume
-          </a>
+          </Link>
         </div>
 
         <div className="md:hidden flex items-center gap-3">
@@ -98,14 +126,13 @@ export function Navbar() {
               </li>
             ))}
             <li>
-              <a
-                href={personalInfo.resumeUrl}
-                target="_blank"
-                rel="noopener noreferrer"
+              <Link
+                href="/resume"
+                onClick={() => setMenuOpen(false)}
                 className="inline-flex text-sm font-semibold border border-neutral-300 dark:border-neutral-700 text-neutral-700 dark:text-neutral-300 px-4 py-1.5 rounded-full"
               >
                 Resume
-              </a>
+              </Link>
             </li>
           </ul>
         </div>

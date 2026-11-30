@@ -1,6 +1,7 @@
 "use client";
 
 import { AnimatedSection } from "@/components/ui/AnimatedSection";
+import { Amp } from "@/components/ui/Amp";
 
 const items = [
   {
@@ -26,7 +27,7 @@ const items = [
   {
     num: "05",
     title: "Leading PM Teams",
-    body: "Led the product management department at Penta Global and lead it now at Inument Solutions. Mentored 5 junior PMs on roadmap thinking, PRD and SRS reviews, stakeholder communication and prioritisation. Good PMs make other PMs better. That's the multiplier.",
+    body: "Led the product management department at Penta Global and lead it now at Inument Solutions. Mentored 10 PMs on roadmap thinking, PRD and SRS reviews, stakeholder communication and prioritisation. Good PMs make other PMs better. That's the multiplier.",
   },
   {
     num: "06",
@@ -36,8 +37,8 @@ const items = [
 ];
 
 const stats = [
-  { value: "30",  label: "People in the\nlargest team led" },
-  { value: "5",   label: "Junior PMs\nmentored" },
+  { value: "25",  label: "People in the\nlargest team led" },
+  { value: "10",  label: "PMs\nmentored" },
   { value: "50+", label: "User & stakeholder\ninterviews run" },
   { value: "10", label: "Communities\nfield-researched" },
   { value: "3",   label: "Startups\nfounded or advised" },
@@ -52,9 +53,9 @@ export function BeyondPM() {
 
         <AnimatedSection className="mb-16">
           <div className="flex items-center gap-4">
-            <span className="text-xs font-mono text-neutral-400 dark:text-neutral-600">(04)</span>
+            <span className="text-xs font-mono text-neutral-500 dark:text-neutral-400">(04)</span>
             <p className="text-xs font-bold uppercase tracking-[0.25em] text-neutral-500 dark:text-neutral-400">
-              Beyond Product Management
+              Leadership
             </p>
             <div className="flex-1 h-px bg-neutral-200 dark:bg-neutral-800" />
           </div>
@@ -83,12 +84,12 @@ export function BeyondPM() {
             <AnimatedSection key={item.num} delay={i * 0.07}>
               <div className="border-t border-neutral-100 dark:border-neutral-900 py-8 md:pr-16">
                 <div className="flex gap-5">
-                  <span className="text-xs font-mono text-neutral-300 dark:text-neutral-700 mt-1 shrink-0 tabular-nums">
+                  <span className="text-xs font-mono text-neutral-500 dark:text-neutral-400 mt-1 shrink-0 tabular-nums">
                     {item.num}
                   </span>
                   <div>
-                    <h3 className="font-bold text-neutral-900 dark:text-white text-lg mb-3">
-                      {item.title}
+                    <h3 className="font-display font-bold text-neutral-900 dark:text-white text-lg mb-3">
+                      <Amp text={item.title} />
                     </h3>
                     <p className="text-sm text-neutral-500 dark:text-neutral-400 leading-relaxed">
                       {item.body}
@@ -101,13 +102,13 @@ export function BeyondPM() {
         </div>
 
         <AnimatedSection delay={0.2}>
-          <div className="border-t border-neutral-100 dark:border-neutral-900 pt-12 flex flex-wrap gap-x-14 gap-y-8">
+          <div className="border-t border-neutral-100 dark:border-neutral-900 pt-12 grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-6 gap-x-8 gap-y-10">
             {stats.map((stat) => (
               <div key={stat.label}>
-                <p className="text-4xl font-black text-neutral-900 dark:text-white tabular-nums">
+                <p className="font-display text-4xl font-black text-neutral-900 dark:text-white tabular-nums">
                   {stat.value}
                 </p>
-                <p className="text-xs font-semibold uppercase tracking-widest text-neutral-400 dark:text-neutral-500 mt-1.5 leading-snug whitespace-pre-line">
+                <p className="text-xs font-semibold uppercase tracking-widest text-neutral-500 dark:text-neutral-400 mt-1.5 leading-snug whitespace-pre-line">
                   {stat.label}
                 </p>
               </div>

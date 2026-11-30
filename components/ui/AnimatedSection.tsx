@@ -42,7 +42,7 @@ export function AnimatedSection({ children, className, delay = 0 }: AnimatedSect
     <div
       ref={ref}
       className={cn(
-        "transition-[opacity,transform] ease-out duration-700",
+        "reveal transition-[opacity,transform] ease-out duration-700",
         visible ? "opacity-100 translate-y-0" : "opacity-0 translate-y-4",
         className
       )}

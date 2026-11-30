@@ -1,5 +1,6 @@
 "use client";
 
+import { ArrowUpRight } from "lucide-react";
 import { AnimatedSection } from "@/components/ui/AnimatedSection";
 import { personalInfo } from "@/data/personalInfo";
 
@@ -18,17 +19,16 @@ const links = [
   },
   {
     label: "Resume",
-    value: "Download PDF →",
-    href: personalInfo.resumeUrl,
+    value: "View resume",
+    href: "/resume",
     external: false,
-    download: "Plabon_Shekh_Product_Manager",
   },
 ];
 
 export function Contact() {
   return (
-    <section id="contact" className="relative bg-neutral-950 overflow-hidden">
-      <div className="section-num-dark">08</div>
+    <section data-band="dark" id="contact" className="relative bg-neutral-950 overflow-hidden">
+      <div className="section-num-dark">07</div>
       {/* Top border */}
       <div className="h-px bg-neutral-800" />
 
@@ -37,8 +37,8 @@ export function Contact() {
         {/* Section label */}
         <AnimatedSection className="pt-16 mb-20">
           <div className="flex items-center gap-4">
-            <span className="text-xs font-mono text-neutral-600">(08)</span>
-            <p className="text-xs font-bold uppercase tracking-[0.25em] text-neutral-500">
+            <span className="text-xs font-mono text-neutral-400">(07)</span>
+            <p className="text-xs font-bold uppercase tracking-[0.25em] text-neutral-400">
               Contact
             </p>
             <div className="flex-1 h-px bg-neutral-800" />
@@ -53,13 +53,13 @@ export function Contact() {
         </AnimatedSection>
         <AnimatedSection delay={0.08}>
           <h2 className="font-display text-6xl font-black md:text-8xl lg:text-[9rem] leading-none tracking-tight mb-16">
-            <span className="italic font-normal text-neutral-500">something real.</span>
+            <span className="italic font-normal text-neutral-400">something real.</span>
           </h2>
         </AnimatedSection>
 
         {/* Domains */}
         <AnimatedSection delay={0.12} className="mb-20">
-          <p className="text-xs font-mono text-neutral-600 tracking-widest">
+          <p className="text-sm text-neutral-400">
             Enterprise &amp; Workflow · AI Products · Self-serve SaaS · Remote or Global
           </p>
         </AnimatedSection>
@@ -74,18 +74,15 @@ export function Contact() {
               href={link.href}
               target={link.external ? "_blank" : undefined}
               rel={link.external ? "noopener noreferrer" : undefined}
-              download={link.download || undefined}
-              className="group flex items-center justify-between py-7 border-b border-neutral-800 hover:pl-4 transition-all duration-300"
+              className="group flex flex-wrap items-center justify-between gap-x-4 gap-y-1 py-6 sm:py-7 border-b border-neutral-800 hover:pl-4 transition-all duration-300"
             >
-              <span className="text-xs font-mono text-neutral-600 uppercase tracking-widest w-24 shrink-0">
+              <span className="text-xs font-mono text-neutral-400 uppercase tracking-widest w-full sm:w-24 shrink-0">
                 {link.label}
               </span>
-              <span className="flex-1 text-lg md:text-2xl font-semibold text-neutral-300 group-hover:text-white transition-colors">
+              <span className="flex-1 min-w-0 text-lg md:text-2xl font-semibold text-neutral-300 group-hover:text-white transition-colors">
                 {link.value}
               </span>
-              <span className="text-neutral-700 group-hover:text-white group-hover:translate-x-1 transition-all text-xl">
-                ↗
-              </span>
+              <ArrowUpRight size={22} aria-hidden="true" className="shrink-0 text-neutral-500 group-hover:text-white group-hover:translate-x-1 transition-all " />
             </a>
           </AnimatedSection>
         ))}

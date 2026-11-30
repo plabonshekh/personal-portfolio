@@ -11,14 +11,6 @@ export function Hero() {
       <div className="relative z-10 mx-auto max-w-6xl px-6 w-full">
         <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 lg:gap-20 items-center">
         <div className="flex flex-col justify-center">
-          {/* Overline */}
-          <p
-            style={{ animation: "fadeInUp 0.4s ease-out 0.1s both" }}
-            className="mb-8 text-xs font-semibold uppercase tracking-[0.3em] text-neutral-400 dark:text-neutral-500"
-          >
-            Head of Product &amp; Growth · Inument Solutions
-          </p>
-
           {/* Main headline */}
           <h1
             style={{ animation: "fadeInUp 0.6s ease-out 0.2s both" }}
@@ -31,16 +23,38 @@ export function Hero() {
             <span className="italic font-normal">operate at scale.</span>
           </h1>
 
-          {/* Divider */}
+          {/* Byline: who, what, where */}
           <div
-            style={{ animation: "expandX 0.5s ease-out 0.5s both" }}
-            className="origin-left h-px w-24 bg-neutral-300 dark:bg-neutral-700 mb-8"
-          />
+            style={{ animation: "fadeInUp 0.5s ease-out 0.3s both" }}
+            className="flex items-center gap-4 border-t border-neutral-200 dark:border-neutral-800 pt-6 mb-6"
+          >
+            <div className="relative h-16 w-12 shrink-0 overflow-hidden border border-neutral-200 dark:border-neutral-800 lg:hidden">
+              <Image
+                src="/images/plabon.jpeg"
+                alt=""
+                fill
+                sizes="48px"
+                className="object-cover object-top grayscale"
+                priority
+              />
+            </div>
+            <div className="text-sm leading-snug">
+              <p className="font-semibold text-neutral-900 dark:text-white">
+                {personalInfo.name}
+              </p>
+              <p className="text-neutral-600 dark:text-neutral-400">
+                Head of Product &amp; Growth, Inument Solutions
+              </p>
+              <p className="text-neutral-600 dark:text-neutral-400">
+                Dhaka · Open to remote and global roles
+              </p>
+            </div>
+          </div>
 
           {/* Bio */}
           <p
             style={{ animation: "fadeInUp 0.5s ease-out 0.4s both" }}
-            className="max-w-xl text-lg leading-relaxed text-neutral-500 dark:text-neutral-400 mb-10"
+            className="max-w-xl text-lg leading-relaxed text-neutral-600 dark:text-neutral-400 mb-10"
           >
             I started as a founding engineer. Now I own products end to end, from
             vision and roadmap to rollout and results: enterprise ERP, national
@@ -60,13 +74,12 @@ export function Hero() {
               View My Work
               <ArrowDown size={14} />
             </Link>
-            <a
-              href={personalInfo.resumeUrl}
-              download="Plabon_Shekh_Product_Manager"
+            <Link
+              href="/resume"
               className="inline-flex items-center gap-2 border border-neutral-300 dark:border-neutral-700 text-neutral-700 dark:text-neutral-300 px-7 py-3.5 rounded-full text-sm font-semibold hover:bg-neutral-100 dark:hover:bg-neutral-900 transition-colors"
             >
-              Download Resume
-            </a>
+              View Resume
+            </Link>
           </div>
         </div>
 
@@ -78,8 +91,9 @@ export function Hero() {
           <div className="relative w-72 xl:w-80 aspect-[3/4] overflow-hidden border border-neutral-200 dark:border-neutral-800">
             <Image
               src="/images/plabon.jpeg"
-              alt="Plabon Shekh, Head of Product &amp; Growth"
+              alt="Plabon Shekh, Head of Product & Growth"
               fill
+              sizes="(min-width: 1280px) 320px, 288px"
               className="object-cover object-center grayscale"
               priority
             />
@@ -87,15 +101,6 @@ export function Hero() {
         </div>
 
         </div>
-      </div>
-
-      {/* Scroll indicator */}
-      <div
-        style={{ animation: "fadeIn 0.4s ease-out 1.2s both" }}
-        className="absolute bottom-10 left-6 md:left-12 flex items-center gap-3 text-xs tracking-widest uppercase text-neutral-300 dark:text-neutral-700"
-      >
-        <div className="h-px w-6 bg-neutral-300 dark:bg-neutral-700" />
-        Scroll
       </div>
     </section>
   );

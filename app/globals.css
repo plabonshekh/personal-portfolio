@@ -33,8 +33,14 @@
 
   ::-webkit-scrollbar { width: 4px; }
   ::-webkit-scrollbar-track { background: transparent; }
-  ::-webkit-scrollbar-thumb { background: #d1d5db; border-radius: 2px; }
-  .dark ::-webkit-scrollbar-thumb { background: #374151; }
+  ::-webkit-scrollbar-thumb { background: #d4d4d4; border-radius: 2px; }
+  .dark ::-webkit-scrollbar-thumb { background: #404040; }
+
+  :focus-visible {
+    outline: 2px solid currentColor;
+    outline-offset: 3px;
+    border-radius: 2px;
+  }
 }
 
 @keyframes ticker {
@@ -64,37 +70,59 @@
   /* Large decorative section numbers — right-side only */
   .section-num {
     position: absolute;
-    right: -1rem;
-    top: 50%;
-    transform: translateY(-60%);
-    font-family: var(--font-inter), system-ui, sans-serif;
-    font-size: clamp(8rem, 18vw, 16rem);
+    right: -0.5rem;
+    top: 0;
+    font-family: var(--font-playfair), Georgia, serif;
+    font-size: clamp(6rem, 11vw, 11rem);
     font-weight: 900;
     line-height: 1;
-    color: #f1f5f9;
+    color: #f5f5f5;
     user-select: none;
     pointer-events: none;
     z-index: 0;
+    display: none;
   }
 
   .dark .section-num {
-    color: #222222;
+    color: #1c1c1c;
   }
 
   /* For sections that are always dark (bg-neutral-950) regardless of theme */
   .section-num-dark {
     position: absolute;
-    right: -1rem;
-    top: 50%;
-    transform: translateY(-60%);
-    font-family: var(--font-inter), system-ui, sans-serif;
-    font-size: clamp(8rem, 18vw, 16rem);
+    right: -0.5rem;
+    top: 0;
+    font-family: var(--font-playfair), Georgia, serif;
+    font-size: clamp(6rem, 11vw, 11rem);
     font-weight: 900;
     line-height: 1;
     color: #1c1c1c;
     user-select: none;
     pointer-events: none;
     z-index: 0;
+    display: none;
   }
 
+  @media (min-width: 768px) {
+    .section-num,
+    .section-num-dark {
+      display: block;
+    }
+  }
+
+
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    transition-delay: 0ms !important;
+  }
+  html {
+    scroll-behavior: auto;
+  }
 }

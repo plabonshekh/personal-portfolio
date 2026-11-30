@@ -5,13 +5,13 @@ import { AnimatedSection } from "@/components/ui/AnimatedSection";
 
 export function About() {
   return (
-    <section id="about" className="relative bg-neutral-950 py-24 md:py-36 overflow-hidden">
-      <div className="section-num-dark">07</div>
+    <section data-band="dark" id="about" className="relative bg-neutral-950 py-24 md:py-36 overflow-hidden">
+      <div className="section-num-dark">06</div>
       <div className="relative z-10 mx-auto max-w-6xl px-6">
         <AnimatedSection className="mb-16">
           <div className="flex items-center gap-4">
-            <span className="text-xs font-mono text-neutral-600">(07)</span>
-            <p className="text-xs font-bold uppercase tracking-[0.25em] text-neutral-500">
+            <span className="text-xs font-mono text-neutral-400">(06)</span>
+            <p className="text-xs font-bold uppercase tracking-[0.25em] text-neutral-400">
               About
             </p>
             <div className="flex-1 h-px bg-neutral-800" />
@@ -80,19 +80,11 @@ export function About() {
                   <p className="mt-1 text-neutral-400">BASIS National ICT Award · ICT Division Entrepreneur of the Year, 2019.</p>
                 </div>
               </div>
-              <p className="text-base text-neutral-500">
+              <p className="text-base text-neutral-400">
                 <span className="text-neutral-400 uppercase tracking-widest text-xs font-semibold">Certifications</span>{" "}
                 AI Generalist (Outskill) · Google Data Analytics (Coursera) · Python Essentials for Data Science (edX) · Digital Product Management (Ostad) · Agile Methodology for Startups · Product Management Career Program (HDNB)
               </p>
             </div>
-
-            <blockquote className="mt-10 border-l-2 border-neutral-700 pl-6">
-              <p className="text-neutral-300 text-lg font-medium italic leading-relaxed">
-                &ldquo;The best products aren&apos;t built by shipping features.
-                They&apos;re built by understanding the problem so well that
-                the right solution becomes obvious.&rdquo;
-              </p>
-            </blockquote>
           </AnimatedSection>
         </div>
       </div>
